@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c3e50;
+    /* Dark blue-gray */
+    --secondary-color: #ecf0f1;
+    /* Light gray */
+    --text-color: #34495e;
+    /* Slate dark text */
+    --background-color: #e3f2fd;
+    /* Light blue */
+    --accent-color: #2980b9;
+    /* Calming blue */
+    --border-radius: 8px;
+    --transition: all 0.3s ease-in-out;
+}
+
+body,
+html {
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+.App {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 2rem 1rem;
+    /* background: linear-gradient(135deg,
+            #1e8bd8 0%, */
+    /* Light blue */
+    /* #bbdefb 50%, */
+    /* Soft sky blue */
+    /* #075290 100% */
+    /* Slightly deeper blue */
+    /* ); */
+    background: lightgray;
+    overflow-y: auto;
+    position: relative;
+    scroll-behavior: smooth;
+}
+
+.App::-webkit-scrollbar {
+    width: 8px;
+}
+
+.App::-webkit-scrollbar-thumb {
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius);
+    opacity: 0.5;
+}
+
+.App::-webkit-scrollbar-track {
+    background: var(--secondary-color);
+}
