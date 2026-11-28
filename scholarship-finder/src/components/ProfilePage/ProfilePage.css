@@ -1,0 +1,308 @@
+:root {
+  --primary: #2c3e50;
+  --accent: #3498db;
+  --secondary-accent: #2ecc71;
+  --bg: #f8f9fa;
+  --card-bg: #ffffff;
+  --text: #34495e;
+  --light-text: #7f8c8d;
+  --border-radius: 16px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.profile-container {
+  max-width: 1200px;
+  min-height: 90vh;
+  margin: 100px auto 2rem;
+  padding: 2.5rem;
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+  color: var(--text);
+  overflow-y: scroll;
+}
+.profile-container::-webkit-scrollbar{
+    width: 0;
+    height: 0;
+}
+
+.profile-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: linear-gradient(90deg, var(--accent), var(--secondary-accent));
+}
+
+.profile-container:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+}
+
+.profile-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+  font-weight: 700;
+  text-align: center;
+  width: 100%;
+}
+
+.profile-container h1::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--secondary-accent));
+  border-radius: 2px;
+}
+
+.profile-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: var(--border-radius);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-box:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.profile-pic-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 250px;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+  z-index: 2;
+}
+
+.profile-pic-container::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+  background: linear-gradient(135deg, var(--accent), var(--secondary-accent));
+  border-radius: 50%;
+  z-index: 1;
+  opacity: 0.2;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.profile-table {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.profile-field {
+  margin-bottom: 1rem;
+}
+
+.profile-field label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.profile-field p {
+  padding: 0.8rem 1rem;
+  background: var(--bg);
+  border-radius: var(--border-radius);
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.profile-field input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  background: white;
+  transition: var(--transition);
+}
+
+.profile-field input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+#profilePicture{
+    width: 100px;
+    height: 30px;
+    background: linear-gradient(135deg, var(--accent), var(--secondary-accent));
+}
+
+.file-input-container {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.file-input-label {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(135deg, var(--accent), var(--secondary-accent));
+  color: white;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+}
+
+.file-input-label:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+}
+
+.file-input{
+    z-index: 1000;
+    background-color: white;
+    padding: 5px;
+    border: 2px solid #e0e0e0;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.button-group button {
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.save-btn {
+  background: linear-gradient(135deg, var(--secondary-accent), #27ae60);
+  color: white;
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #27ae60, #219653);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(39, 174, 96, 0.3);
+}
+
+.cancel-btn {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: linear-gradient(135deg, #c0392b, #a53125);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(231, 76, 60, 0.3);
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, var(--accent), #2980b9);
+  color: white;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(135deg, #2980b9, #2472a4);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(41, 128, 185, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .profile-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .profile-table {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+  
+  .profile-pic-container {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 1.5rem;
+    margin: 90px auto 1rem;
+  }
+  
+  .profile-box {
+    padding: 1.5rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .button-group button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-container h1 {
+    font-size: 2rem;
+  }
+  
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+  }
+}
